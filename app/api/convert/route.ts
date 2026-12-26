@@ -36,7 +36,7 @@ ${sourceCode}
 Convert to ${targetLanguage}:`
 
     const { text } = await generateText({
-      model: groq("llama-3.3-70b-versatile"),
+      model: groq("openai/gpt-oss-120b"),
       prompt,
       temperature: 0.1,
     })
